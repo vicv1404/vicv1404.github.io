@@ -1,0 +1,58 @@
+body {
+    background-color: black;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: white;
+    padding-bottom: 10%;
+}
+
+a {
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+}
+
+img {
+    width: 80%;
+    max-height: auto;
+}
+
+#title {
+    color: red;
+}
+
+button {
+    background-color: black;
+    color: red;
+    padding: 1%;
+    border-color: red;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+button:hover {
+    background-color: red;
+    color: black;
+    border-color: black;
+}
+
+#statement {
+    padding-right: 15%;
+}
+
+#review {
+    padding-left: 15%;
+}
+
+#ArtistStatement {
+    padding-left: 2.5%;
+    padding-right: 2.5%;
+}
+
+#LitReview {
+    padding-left: 1%;
+    padding-right: 1%;
+}

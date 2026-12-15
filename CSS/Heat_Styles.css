@@ -1,0 +1,59 @@
+body {
+    background-color: black;
+    color: white;
+    padding-bottom: 2%;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+img {
+    max-height: 85vh;
+    max-width: auto;
+}
+
+button {
+    background-color: black;
+    color:red;
+    border-color: red;
+    font-family: 'Times New Roman', Times, serif;
+    padding-left: 1%;
+    padding-right: 1%;
+}
+
+button:hover {
+    background-color: red;
+    color: black;
+    border-color: black;
+}
+
+div {
+    display: flex;
+    justify-content: center;
+    background-color: #292727
+}
+
+#gallery {
+    color: white;
+}
+
+#heat {
+    padding-bottom: 2%;
+}
+
+#carousel {
+    padding-bottom: 2%;
+}
+
+#title {
+    color: red;
+    display: flex;
+    justify-content: center;
+    font-size: xx-large;
+}
+
+#writing {
+    display: flex;
+    justify-content: center;
+    max-width: 90%;
+    text-indent: 4vw;
+    padding-left: 5%;
+}

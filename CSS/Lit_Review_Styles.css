@@ -1,0 +1,45 @@
+body {
+    background-color: white;
+    color: black;
+    max-width: 80%;
+    padding-left: 10%;
+    padding-bottom: 10%;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.footnote {
+    color: maroon;
+}
+
+a {
+    color: maroon;
+    text-decoration: none;
+}
+
+a:hover {
+    color: red;
+}
+
+p {
+    text-indent: 4vw;
+}
+
+.colorchange {
+    color: maroon;
+    text-align: center;
+}
+
+button {
+    background-color: maroon;
+    color:white;
+    border-color: white;
+    font-family: 'Times New Roman', Times, serif;
+    padding-left: 1%;
+    padding-right: 1%;
+}
+
+button:hover {
+    background-color: white;
+    color: maroon;
+    border-color: maroon;
+}
